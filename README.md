@@ -1,59 +1,36 @@
-# 📊 HR Dashboard – Power BI
+# HR Dashboard
 
-Hello everyone 👋  
-I'm excited to share my new **HR Dashboard** built using **Power BI**.
+Power BI dashboard on workforce size, salaries, hiring trend, employment type and work location.
 
----
+![Dashboard preview](images/dashboard.png)
 
-## 🛠️ Project Overview
+## Headline numbers
 
-In this project, I used **Power Query** for data cleaning and added conditional columns to enhance the accuracy of analysis:
+| Metric | Value |
+| --- | --- |
+| Employees | 276 |
+| Average salary | 72.48K |
 
-- 🔹 **Salary Group**
-- 🔹 **Years of Work**
-- 🔹 **Work State**
+## Key insights
 
----
+- Hiring peaked in 2019 (79) and was lowest in 2021 (48).
+- 212 employees are full-time and 64 part-time.
+- 169 earn between 50K and 100K; 47 earn more than 100K.
+- About 66% are permanent.
+- Remote is the largest single work location (71 employees).
 
-## 📈 Key Insights
+## Tools
 
-- 💰 **Average Salary**: 72.48K  
-- 👥 **Total Employees**: 276  
-- 📅 **Hiring Trend**:  
-  - Highest in **2019**  
-  - Lowest in **2021**  
-- 🧑‍💼 **Work State**: Majority of employees are **full-time**  
-- 💵 **Salary Groups**:  
-  - Most employees earn between **50K–100K**  
-  - Few employees earn **more than 100K**  
-- 📌 **Employment Type**: ~66% of employees are **permanent**  
-- 🌍 **Work Location**: Most employees work **remotely**
+Power BI · Power Query (added Salary Group, Years of Work and Work State columns)
 
----
+## Repository structure
 
-## 🎯 Purpose
+```text
+├── dashboard/HR Data.pbix
+├── images/dashboard.png
+└── README.md
+```
 
-This dashboard helps HR teams better understand:
+## How to open
 
-- Workforce distribution  
-- Salary structures  
-- Employment trends  
-
-All to support smarter, data-driven decision-making.
----
-
-## 🖼️ Dashboard Preview
-
-Here's a snapshot of the HR Dashboard for a quick visual overview:
-
-![HR Dashboard Preview](HR%20Dashboard.png)
-
-
-
-
----
-
-## 💬 Feedback
-
-Looking forward to your feedback and suggestions!  
-Feel free to open an issue or drop a comment 🌟
+Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
