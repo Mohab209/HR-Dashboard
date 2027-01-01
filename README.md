@@ -1,5 +1,7 @@
 # HR Dashboard
 
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
+
 Power BI dashboard on workforce size, salaries, hiring trend, employment type and work location.
 
 ![Dashboard preview](images/dashboard.png)
@@ -34,3 +36,9 @@ Power BI · Power Query (added Salary Group, Years of Work and Work State column
 ## How to open
 
 Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
