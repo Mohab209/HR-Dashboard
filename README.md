@@ -1,59 +1,44 @@
-# 📊 HR Dashboard – Power BI
+# HR Dashboard
 
-Hello everyone 👋  
-I'm excited to share my new **HR Dashboard** built using **Power BI**.
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
 
----
+Power BI dashboard on workforce size, salaries, hiring trend, employment type and work location.
 
-## 🛠️ Project Overview
+![Dashboard preview](images/dashboard.png)
 
-In this project, I used **Power Query** for data cleaning and added conditional columns to enhance the accuracy of analysis:
+## Headline numbers
 
-- 🔹 **Salary Group**
-- 🔹 **Years of Work**
-- 🔹 **Work State**
+| Metric | Value |
+| --- | --- |
+| Employees | 276 |
+| Average salary | 72.48K |
 
----
+## Key insights
 
-## 📈 Key Insights
+- Hiring peaked in 2019 (79) and was lowest in 2021 (48).
+- 212 employees are full-time and 64 part-time.
+- 169 earn between 50K and 100K; 47 earn more than 100K.
+- About 66% are permanent.
+- Remote is the largest single work location (71 employees).
 
-- 💰 **Average Salary**: 72.48K  
-- 👥 **Total Employees**: 276  
-- 📅 **Hiring Trend**:  
-  - Highest in **2019**  
-  - Lowest in **2021**  
-- 🧑‍💼 **Work State**: Majority of employees are **full-time**  
-- 💵 **Salary Groups**:  
-  - Most employees earn between **50K–100K**  
-  - Few employees earn **more than 100K**  
-- 📌 **Employment Type**: ~66% of employees are **permanent**  
-- 🌍 **Work Location**: Most employees work **remotely**
+## Tools
 
----
+Power BI · Power Query (added Salary Group, Years of Work and Work State columns)
 
-## 🎯 Purpose
+## Repository structure
 
-This dashboard helps HR teams better understand:
+```text
+├── dashboard/HR Data.pbix
+├── images/dashboard.png
+└── README.md
+```
 
-- Workforce distribution  
-- Salary structures  
-- Employment trends  
+## How to open
 
-All to support smarter, data-driven decision-making.
----
-
-## 🖼️ Dashboard Preview
-
-Here's a snapshot of the HR Dashboard for a quick visual overview:
-
-![HR Dashboard Preview](HR%20Dashboard.png)
-
-
-
+Download the `.pbix` file and open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 
 ---
 
-## 💬 Feedback
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
 
-Looking forward to your feedback and suggestions!  
-Feel free to open an issue or drop a comment 🌟
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
